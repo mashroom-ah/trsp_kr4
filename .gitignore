@@ -1,0 +1,40 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+.venv
+
+# Файлы кэша Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Файлы базы данных (если бы был SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# Логи и временные файлы
+*.log
+*.pid
+*.tmp
+
+# Переменные окружения (секреты)
+.env
+.env.local
+
+# Настройки IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Файлы отчётов тестов
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Файлы, созданные Alembic при выполнении (не миграции, а именно временные)
+alembic/__pycache__/
+alembic/versions/__pycache__/
